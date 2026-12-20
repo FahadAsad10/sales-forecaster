@@ -2,7 +2,7 @@
 
 **Retail demand forecasting that turns into a purchase order.** A gradient-boosting model forecasts the next 28 days of sales for every store and product category, a calibrated range shows how sure it is, and a reorder planner converts that into how many units to order today. Built with scikit-learn and an interactive Streamlit dashboard, packaged with Docker and tested in CI.
 
-**[▶ Live demo](https://fahadasad10.github.io/sales-forecaster/)** (runs in your browser, first load ~40 s)
+**[Live demo](https://fahadasad10.github.io/sales-forecaster/)** (runs in your browser, first load ~40 s)
 
 ![Sales Forecaster overview](docs/overview.png)
 

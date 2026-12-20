@@ -1,10 +1,14 @@
 [theme]
 base = "dark"
-primaryColor = "#4fd1c5"
-backgroundColor = "#0b0b10"
-secondaryBackgroundColor = "#15151d"
-textColor = "#ececf1"
-font = "sans serif"
+primaryColor = "#ec6a3c"
+backgroundColor = "#15120f"
+secondaryBackgroundColor = "#1d1915"
+textColor = "#f2eadd"
+font = "'Public Sans':https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Newsreader:https://fonts.googleapis.com/css2?family=Newsreader:wght@500;600&display=swap, serif"
+codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap, monospace"
+baseRadius = "4px"
+borderColor = "#3a3229"
 
 [server]
 headless = true
