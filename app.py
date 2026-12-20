@@ -23,7 +23,7 @@ from sales_forecaster.model import future_frame as make_future
 
 MODEL_DIR = Path("models")
 ACCENT = "#9fb58c"
-PALETTE = ["#9fb58c", "#ec6a3c", "#e3b34c", "#e07a6a", "#e3b34c"]
+PALETTE = ["#9fb58c", "#ec6a3c", "#e3b34c", "#e07a6a", "#8c7b65"]
 
 st.set_page_config(page_title="Sales Forecaster", layout="wide")
 
